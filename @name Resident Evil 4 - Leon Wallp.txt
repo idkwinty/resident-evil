@@ -1,0 +1,33 @@
+/* @name Resident Evil 4 - Leon Wallpaper */
+/* @description Custom Discord background using an embedded RE4 screenshot. */
+/* Resident Evil 4 wallpaper for Equicord QuickCSS */
+/* Paste into Equicord > Themes > Edit QuickCSS. */
+/* The image is embedded here; no separate image file is needed. */
+
+#app-mount {
+  background: url("data:image/webp;base64,UklGRvRxAABXRUJQVlA4IOhxAADwQQKdASrgAp4BPjEYiUOiIaEjJ1QaCGAGCWlub9HUZmjQQSVdcZSXFBZkc9C1x97/n0h+N9UnrQE8Lwfl589/7H5geg/m0+hfw3mt+m/rK6F/IL2i/rH2M/xf7n+i+8/9s/dT+i8S5+sfxr9t/595Ovwq9ha3HpK/Snxj90f6J7K/nH7v/zj4e+v3sc/3L+Gfub/KfhH+R/vl/AOdD/1X8T/Bj1nvun+T+U37MP9v/hv7s/yQiytAB4J6s88e+4cGGAf6NJS2GAUzbMwFDaT3XXYR1k6ZCiep6B2Qq3x3LT5RX+yJxB5Eq+AbrfbnRnmf9x4tnso78Bs3e6AiXX95EHsiK5I++cH1TaXOa88lIFzpNOLJ6xj9zl+lHuqFoEkZU0Yj/SUWA7kzR7RaO3DHDIFrNa3jvRTEMUr1JmwG8mudHI+MRUcnDcB4nDiYMnUjVNPRBOVTovn2NcXhAbXfyIC/hiywfQXVTHac1j1K9wPRcKC7z678IOA7KE5bEQ6XG1z7wPguDOxFeiXbtiN/gPL6wFSNBekgAkmbkpmJ8nK8pfeX4RCrtPOv5AHkHqrL3Ukeyb9eRfdB/uKMt3na9aq02OAbxePqSc7AQrCNpVXRuc8wDFnJN+RFW0BakBwexHnYag29vyUJHr1Xtdg+ad5j7bgE5tnHtKJRjKtAM96k0j5FThE//3IpKbS0zgbkO5uvrVzx/LvSiGuGx3aK+DzLx2OTpTpAzGqUjUh1nlpdibVglm3nwcosqCb7Dc/pr9rmKa5EBC+/T/vvDruyjC9zoqYEQukQm8GCEHw45FfofHKyM+UZIlRkzWllA4eQmqgz6SvGT1p4mTXGRDL1k+fbBMrRBEN+qzT85Oo501q6HAbSmPpiq/+fei23uBi0dVeNPDoZFhVDkAsMaK11+jDSqeo1yr4Sig
+}
+
+html,
+body,
+#app-mount,
+#app-mount > div {
+  background-color: transparent !important;
+}
+
+/* Keep Discord's layout layers see-through so the wallpaper is visible. */
+#app-mount [class*="layers_"],
+#app-mount [class*="layer_"],
+#app-mount [class*="base_"],
+#app-mount [class*="app_"],
+#app-mount [class*="bg_"] {
+  background: transparent !important;
+}
+
+/* Subtle dark translucent surfaces for readability. */
+#app-mount [class*="sidebar_"],
+#app-mount [class*="chat_"],
+#app-mount [class*="members_"],
+#app-mount [class*="container_"] {
+  background-color: rgba(12, 12, 14, 0.60) !important;
+}
